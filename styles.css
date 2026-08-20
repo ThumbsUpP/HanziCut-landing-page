@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  --bg: #111316;
+  --surface: #191c20;
+  --fg: #eceff1;
+  --muted: #a5adb4;
+  --border: rgba(255, 255, 255, 0.1);
+  --accent: #78d8b4;
+  --font-display: "Aptos Display", "SF Pro Display", -apple-system,
+    BlinkMacSystemFont, system-ui, sans-serif;
+  --font-body: "SF Pro Text", "Segoe UI", -apple-system, BlinkMacSystemFont,
+    system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo,
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  overflow-x: hidden;
+  background:
+    radial-gradient(
+      ellipse 70% 44% at 50% -8%,
+      rgba(120, 216, 180, 0.09),
+      transparent 72%
+    ),
+    linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+    var(--bg);
+  background-size: auto, 36px 36px, 36px 36px, auto;
+  color: var(--fg);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.hero {
+  width: min(590px, calc(100vw - 40px));
+  padding: 72px 0;
+  text-align: center;
+}
+
+.logo {
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 30px;
+  filter: drop-shadow(0 14px 30px rgba(0, 0, 0, 0.22));
+}
+
+h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 10vw, 4.75rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.tagline {
+  margin: 22px auto 0;
+  font-size: clamp(1.125rem, 3vw, 1.3rem);
+  font-weight: 450;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+}
+
+.description {
+  max-width: 55ch;
+  margin: 17px auto 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.description strong {
+  color: #c9ced2;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  margin: 34px 0 0;
+  padding: 9px 14px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.045);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.14);
+}
+
+@media (max-width: 520px) {
+  .hero {
+    width: min(100% - 32px, 460px);
+    padding: 48px 0;
+  }
+
+  .logo {
+    width: 66px;
+    height: 66px;
+    margin-bottom: 26px;
+  }
+
+  .tagline {
+    margin-top: 18px;
+  }
+
+  .description {
+    margin-top: 15px;
+    font-size: 0.925rem;
+    line-height: 1.65;
+  }
+
+  .badge {
+    margin-top: 30px;
+  }
+}
