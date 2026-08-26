@@ -1,0 +1,37 @@
+---
+import LandingPage from "../components/LandingPage";
+import "../styles/global.css";
+
+const title = "HanziCut — Chinese study subtitles";
+const description =
+  "HanziCut turns Chinese subtitles into study subtitles with Hanzi, pinyin, and translation. Your videos stay on your computer.";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#111316" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:title" content="HanziCut" />
+    <meta
+      property="og:description"
+      content="Chinese study subtitles for movies and shows."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="HanziCut" />
+    <meta
+      name="twitter:description"
+      content="Chinese study subtitles for movies and shows."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <LandingPage />
+  </body>
+</html>
