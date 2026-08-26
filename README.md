@@ -21,4 +21,6 @@ The static site is generated in `dist/`.
 
 - Build command: `pnpm build`
 - Build output directory: `dist`
-- Node.js version: `22.12` or newer
+- Node.js version: `24.19.0` (latest LTS)
+
+Cloudflare Pages reads the pinned version from `.node-version` or `.nvmrc`.
